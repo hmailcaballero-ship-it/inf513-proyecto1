@@ -1,0 +1,9 @@
+target/
+.env
+logs/
+adjuntos/
+salida/
+*.log
+.idea/
+.vscode/
+*.iml
